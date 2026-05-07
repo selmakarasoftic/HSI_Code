@@ -89,3 +89,108 @@ HSI_Code/
     ├── confusion_matrix_linear_svm.png
     ├── confusion_matrix_multinomial_naive_bayes.png
     └── confusion_matrix_random_forest_svd.png
+```
+
+---
+
+## Folder and File Overview
+
+### `HSI_IMDB_Final_Code.ipynb`
+
+This notebook contains the main experimental workflow. It includes dataset loading, preprocessing, feature extraction, model training, evaluation, cross-validation, hyperparameter tuning, ablation study, statistical testing, error analysis, and saving of results.
+
+### `app.py`
+
+This file contains the Streamlit prototype interface. The app loads the saved final model from the `outputs/` folder and allows users to enter a movie review, view the predicted sentiment, see the confidence score, and provide feedback.
+
+### `requirements.txt`
+
+This file contains the Python libraries required to run the notebook and the Streamlit prototype.
+
+### `data/`
+
+This folder is intended for the dataset. The dataset itself is not included directly in the repository because it is publicly available through Kaggle. The `data/README.md` file explains where to download the dataset and how to place it in the project.
+
+### `outputs/`
+
+This folder contains generated output files from the experiments, including model results, cross-validation results, tuned model results, ablation results, statistical significance results, error analysis files, and the saved final model.
+
+### `figures/`
+
+This folder contains generated visualizations used for analysis and in the paper, such as dataset distribution, token count distribution, model comparison charts, ROC curves, ablation study visualization, error analysis chart, and confusion matrices.
+
+---
+
+## Environment Setup
+
+The project was developed in a Python notebook-based environment using a standard CPU runtime. No GPU is required because the project uses classical machine learning models.
+
+To install the required libraries, run:
+
+```bash
+pip install -r requirements.txt
+```
+
+The main libraries used in this project are:
+
+- pandas
+- NumPy
+- scikit-learn
+- NLTK
+- SciPy
+- statsmodels
+- matplotlib
+- joblib
+- Streamlit
+
+---
+
+## Running the Experiments
+
+To reproduce the experiments, open and run the notebook:
+
+```text
+HSI_IMDB_Final_Code.ipynb
+```
+
+The notebook performs the full machine learning workflow and generates result files and figures.
+
+The main steps in the notebook are:
+
+1. loading the dataset,
+2. preprocessing the reviews,
+3. extracting TF-IDF features,
+4. training and evaluating models,
+5. performing stratified 5-fold cross-validation,
+6. tuning model hyperparameters,
+7. running ablation experiments,
+8. performing statistical significance testing,
+9. analyzing misclassified reviews,
+10. saving outputs and figures.
+
+---
+
+## Running the Streamlit Prototype
+
+To run the Streamlit interface, use:
+
+```bash
+streamlit run app.py
+```
+
+The application loads the trained model from:
+
+```text
+outputs/final_sentiment_model.joblib
+```
+
+The prototype allows the user to enter a movie review and receive a sentiment prediction with a confidence score. It also includes a feedback option to demonstrate the human-in-the-loop concept.
+
+---
+
+## Authors
+
+Dželila Mehanović
+Ilma Gusinac
+Selma Karasoftić  
+Omar Osmanović  
