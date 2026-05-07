@@ -1,0 +1,3 @@
+Test,Statistic,p-value,Compared Models,"b = LR correct, NB wrong","c = LR wrong, NB correct"
+Paired t-test on 5-fold CV F1,12.875136656271694,0.00020983447329043952,Logistic Regression vs Multinomial Naive Bayes,,
+McNemar test on test set,103.90361445783132,0.0,Logistic Regression vs Multinomial Naive Bayes,611.0,302.0

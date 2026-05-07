@@ -1,0 +1,8 @@
+Metric,Value
+Total reviews,50000.0
+Positive reviews,25000.0
+Negative reviews,25000.0
+Raw vocabulary size,390931.0
+Processed vocabulary size,89570.0
+Vocabulary reduction (%),77.09
+Average processed token count,110.51
